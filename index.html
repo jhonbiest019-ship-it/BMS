@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduFlow | Premium School Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/clocks.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div id="app-container">
+        <!-- Sidebar will be injected here -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div style="font-size: 1.2rem; font-weight: 800;">Bright Mind</div>
+                    <div style="font-size: 0.8rem; font-weight: 400; color: var(--text-muted);">School (Islamabad)</div>
+                </div>
+            </div>
+            
+            <div class="sidebar-nav">
+                <nav>
+                    <ul class="nav-links">
+                        <!-- Nav items will be rendered dynamically -->
+                    </ul>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header>
+                <div class="welcome-text">
+                    <h1 id="page-title">Dashboard</h1>
+                    <p id="page-subtitle">Welcome back, Administrator</p>
+                </div>
+                <div class="user-profile" style="display: flex; align-items: center; gap: 1.5rem;">
+                    <div id="pstw-clock-container" class="pstw-clock-wrapper style-2" style="padding: 10px 20px; min-height: auto; margin: 0; transform: scale(0.8);">
+                        <div id="pstw-clock" class="pstw-clock-display" style="font-size: 1.8rem; margin: 0;">00:00:00</div>
+                        <div class="pstw-clock-label" style="font-size: 0.7rem;">PST (Pakistan)</div>
+                    </div>
+                    <!-- Profile avatar placeholder if needed -->
+                </div>
+            </header>
+
+            <div id="render-area">
+                <!-- Content will be dynamically rendered here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Application Script -->
+    <script src="js/data-service.js?v=1.14"></script>
+    <script src="js/app.js?v=1.14"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
